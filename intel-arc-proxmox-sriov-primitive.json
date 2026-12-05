@@ -1,7 +1,7 @@
 {
   "primitive_id": "forum-topic-238107-mapper",
   "version": "1.3.0",
-  "timestamp": "2026-12-04T00:00:17Z",
+  "timestamp": "2026-12-05T06:22:58Z",
   "source": "https://forum.level1techs.com/t/238107",
   "data": {
     "domain": "forum.level1techs.com",
@@ -7487,6 +7487,17 @@
         "content_markdown": "Actually, I did find something interesting in a Gunnir package. (<https://download.gunnir.com/CnDownload/BIOS/BIOS.7z>)\n\nIt seems to contain an intel UEFI executable for flashing raw firmware dumps onto the card by SPI writes instead of through the MEI/igsc sidechannel path. It also has options for locking the card down after exiting the factory and such and a complete firmware image.\n\nFrom what I can tell, the portion that contains the VF count (and corresponds to fwdata) - FITC doesn\u2019t have any signatures next to it, like it does in fwdata. This suggests that the signature could maybe only be checked at update time by the MEI. So, maybe we can get as many VFs as we want, by simply changing the value in the SPI chip directly.\n\nWhat\u2019s more, if that firmware image is what gunnir ships, and that recovery tool is what they give you, it suggests that they leave the cards in manufacturer mode, where you can do SPI writes from the PCIe host (UEFI/linux/whatever) without taking the card apart and attaching a SPI programmer.\n\nThis would mean that you can set gunnir VFs to what you want via software, or maybe even switch your gunnir b50 into an intel b50 if you want. If that part of the firmware really is not signed and checked at boot time, then the sky is the limit, to the point where you could maybe even enable SR-IOV on B580.",
         "trust_level": 1,
         "reply_to_post_number": null
+      },
+      {
+        "username": "DeViLRuNNeR",
+        "post_number": 695,
+        "created_at": "2026-12-04T18:05:09.895Z",
+        "board": "Level1Techs Discussion",
+        "topic": "Proxmox 9.0 + Intel B50 SR-IOV -- finally its almost here! Early Adopter's Guide",
+        "post_id": 4147486,
+        "content_markdown": "Willing to test this on my gunnir GPU. This doesn\u2019t sound like it involves high risk or potential to brick the card.",
+        "trust_level": 1,
+        "reply_to_post_number": 694
       }
     ]
   }
