@@ -1,7 +1,7 @@
 {
   "primitive_id": "forum-topic-238107-mapper",
   "version": "1.3.0",
-  "timestamp": "2026-12-07T06:37:21Z",
+  "timestamp": "2026-12-10T13:20:11Z",
   "source": "https://forum.level1techs.com/t/238107",
   "data": {
     "domain": "forum.level1techs.com",
@@ -7542,6 +7542,17 @@
         "content_markdown": "If anyone wants to quickly check if their card is unlocked and could be flashed in a similar way, without a physical SPI programmer or messing with jumpers:\n\n```\n$ cat /sys/class/mtd/mtd1/flags\n0x800\n```\n\n0x800=locked, 0xc00=unlocked",
         "trust_level": 1,
         "reply_to_post_number": 697
+      },
+      {
+        "username": "DeViLRuNNeR",
+        "post_number": 700,
+        "created_at": "2026-12-09T19:19:56.335Z",
+        "board": "Level1Techs Discussion",
+        "topic": "Proxmox 9.0 + Intel B50 SR-IOV -- finally its almost here! Early Adopter's Guide",
+        "post_id": 4148932,
+        "content_markdown": "Much appreciated I will try it this weekend.\n\nAre you also seeing wildly varying benchmark of perfomance results of VFs in Windows VMs ?",
+        "trust_level": 1,
+        "reply_to_post_number": 698
       }
     ]
   }
